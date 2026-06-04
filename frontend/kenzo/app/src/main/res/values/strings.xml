@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">mobile</string>
+    <string name="titulo_snacks">SNACKS</string>
+    <string name="titulo_bebidas">BEBIDAS</string>
+    <string name="snack_doritos">DORITOS</string>
+    <string name="precio">PRECIO</string>
+    <string name="precio_doritos">S/.2.00</string>
+
+</resources>
