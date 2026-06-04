@@ -126,14 +126,51 @@
                     android:scaleType="centerCrop"
                     android:background="@drawable/circle_imageview" />
 
-                <TextView
-                    style="@style/estilo_precio"
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/cl_doritos1"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="40dp"
-                    android:layout_marginBottom="25dp"
-                    android:layout_weight="4"
-                    android:text="@string/precio_doritos" />
+                    android:layout_weight="4">
+
+                    <TextView
+                        android:id="@+id/tv_nombre_producto"
+                        style="@style/estilo_inventario"
+                        app:layout_constraintTop_toTopOf="@+id/cl_doritos1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/nombre_producto"
+                    />
+
+                    <TextView
+                        android:id="@+id/tv_doritos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/snack_doritos"
+                        style="@style/valores_inventario"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_nombre_producto"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_marginTop="5dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/descripcion"
+                        style="@style/estilo_inventario"
+                        app:layout_constraintTop_toBottomOf="@+id/tv_doritos"
+                        android:layout_marginTop="5dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/descripcion"
+
+
+
+
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
             </LinearLayout>
 

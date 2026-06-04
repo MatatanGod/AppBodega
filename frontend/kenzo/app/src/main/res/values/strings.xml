@@ -5,5 +5,16 @@
     <string name="snack_doritos">DORITOS</string>
     <string name="precio">PRECIO</string>
     <string name="precio_doritos">S/.2.00</string>
+    <string name="precio_coca">S/.3.00</string>
+    <string name="precio_delvalle">S/.4.00</string>
+    <string name="precio_picaras">S/.2.50</string>
+    <string name="snack_picaras">PICARAS</string>
+    <string name="snack_delvalle">DEL VALLE</string>
+    <string name="snack_coca">COCA COLA</string>
+    <string name="nombre_producto">Nombre del producto</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="descripcion">Descripcion</string>
+
+
 
 </resources>
